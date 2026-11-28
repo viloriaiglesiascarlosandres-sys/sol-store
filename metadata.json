@@ -1,0 +1,6 @@
+{
+  "name": "Soleil Store",
+  "description": "Tienda online de sandalias para mujer con estilos casuales, elegantes y deportivos, filtros inteligentes y pedidos directos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
